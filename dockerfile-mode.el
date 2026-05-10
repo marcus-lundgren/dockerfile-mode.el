@@ -20,7 +20,6 @@
 
 ;;; Commentary:
 ;; Highlighting and indentation for Dockerfiles.
-;; Install via MELPA or manually.
 
 ;;; Code:
 
